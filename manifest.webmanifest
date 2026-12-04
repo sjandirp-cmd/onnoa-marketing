@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "온노아 트렌드서칭",
+  "short_name": "트렌드서칭",
+  "description": "온노아 사장님 전용 트렌드 레이더",
+  "lang": "ko",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#313E73",
+  "theme_color": "#313E73",
+  "icons": [
+    { "src": "app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
